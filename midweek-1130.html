@@ -163,7 +163,6 @@
     .ov .chips{grid-template-columns:repeat(2,1fr);}
     table{font-size:12px;}
     th,td{padding:8px 9px;}
-    .share-row .val{width:auto;}
   }
   @media (max-width: 480px){
     body{font-size:13px;}
@@ -176,26 +175,44 @@
     h2{font-size:15px;margin:26px 0 12px;}
     .toc{grid-template-columns:repeat(2,1fr);}
     .ov .sub .sd{font-size:12px;}
-    .share-row .nm{width:52px;font-size:12px;}
     .stk-bar{height:13px;}
     td .it .dsc{font-size:11.5px;}
   }
   /* 负责人图表 */
-  .charts{display:grid;grid-template-columns:1fr 1.25fr;gap:14px;margin:16px 0 20px;align-items:start;}
+  .charts{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0 20px;align-items:stretch;}
   .charts .card{margin-bottom:0;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;will-change:transform;}
   .charts .card:hover{transform:translateY(-4px) scale(1.02);box-shadow:0 4px 10px rgba(23,43,99,.06),0 18px 40px -14px rgba(23,43,99,.22);border-color:rgba(43,92,255,.35);}
   .charts h3{font-size:14px;font-weight:700;display:flex;align-items:center;gap:8px;padding-bottom:10px;border-bottom:1px solid var(--line);margin-bottom:12px;margin-top:2px;}
   .charts h3 .idx{width:20px;height:20px;border-radius:6px;background:var(--grad-main);color:#fff;font-size:12px;display:flex;align-items:center;justify-content:center;flex:none;box-shadow:0 3px 8px -2px rgba(43,92,255,.45);}
+
+  /* ===== 概览区层级优化：克制悬浮 / 强化重点 ===== */
+  .ov .col:hover{transform:none;box-shadow:0 12px 28px -14px rgba(23,43,99,.28);border-color:rgba(43,92,255,.3);}
+  .ov .col h3{font-size:14.5px;letter-spacing:.3px;}
+  .ov .col h3 .idx{box-shadow:0 3px 10px -3px rgba(43,92,255,.5);}
+  .ov .chips{gap:9px;margin:2px 0 14px;}
+  .ov .chip{padding:8px 6px;border-radius:9px;font-size:12.5px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.65);}
+  .ov .chip b{font-size:15px;font-weight:800;margin-left:4px;font-variant-numeric:tabular-nums;}
+  .ov .row{padding:0;}
+  .ov .row + .row{border-top:none;margin-top:12px;padding-top:0;}
+  .ov .row .k{font-size:11.5px;color:var(--ink-3);letter-spacing:.5px;font-weight:600;display:flex;align-items:center;gap:6px;}
+  .ov .row .k::before{content:"";width:3px;height:11px;border-radius:2px;background:var(--cyan);flex:none;}
+  .ov .row .v{font-size:13px;line-height:1.7;margin-top:5px;}
+  .ov .row .v b{font-weight:700;color:#15307a;}
+  .ov .row.em{background:linear-gradient(135deg,#f4f7ff,#fbfcff);border:1px solid #e4ebff;border-radius:10px;padding:11px 13px;}
+  .ov .row.em .k::before{background:var(--blue);}
+  .ov .row.warn{background:linear-gradient(135deg,#fff7f0,#fffbf7);border:1px solid #ffe6cf;border-radius:10px;padding:11px 13px;}
+  .ov .row.warn .k::before{background:var(--orange);}
+  .ov .row.warn .v b{color:#b45309;}
+  .ov .col:first-child .row .v{font-size:12.5px;line-height:1.6;}
+  .ov .sub{position:relative;margin:0 0 14px;padding:2px 0 2px 14px;border-left:2px solid #e3e9f5;border-radius:0;background:none;}
+  .ov .sub:last-child{margin-bottom:0;}
+  .ov .sub:hover{transform:none;background:none;border-left-color:var(--blue);}
+  .ov .sub .st{font-size:13.5px;font-weight:700;color:#152759;line-height:1.5;margin-bottom:3px;letter-spacing:.2px;}
+  .ov .sub .st .sn{font-size:11px;color:var(--blue);font-variant-numeric:tabular-nums;margin-right:8px;letter-spacing:.5px;}
+  .ov .sub .st::before{display:none;}
+  .ov .sub .sd{padding-left:0;font-size:12.5px;line-height:1.65;color:var(--ink-2);}
+  .ov .sub .sd b{color:#1e4fd6;font-weight:700;}
   .chart-note{color:var(--ink-3);font-size:11.5px;margin-top:12px;padding-top:8px;border-top:1px dashed var(--line);}
-  .share-row{display:flex;align-items:center;gap:10px;padding:6px 8px;margin:0 -8px;border-radius:8px;transition:background .18s ease,transform .18s ease;}
-  .share-row:hover{background:var(--blue-bg);transform:translateX(2px);}
-  .share-row:hover .bar{filter:brightness(1.08) saturate(1.15);}
-  .share-row + .share-row{border-top:1px dashed var(--line);}
-  .share-row .nm{width:60px;font-weight:600;font-size:13px;flex-shrink:0;}
-  .share-row .track{flex:1;height:14px;background:#eef1f8;border-radius:7px;overflow:hidden;}
-  .share-row .bar{height:100%;border-radius:7px;background:var(--grad-main);}
-  .share-row .val{width:88px;font-size:12px;color:var(--ink-2);text-align:right;flex-shrink:0;font-variant-numeric:tabular-nums;}
-  .share-row .val b{color:var(--ink);font-size:13px;}
   .stk-row{padding:7px 8px;margin:0 -8px;border-radius:8px;transition:background .18s ease,transform .18s ease;}
   .stk-row:hover{background:var(--blue-bg);transform:translateX(2px);}
   .stk-row:hover .stk-bar .sg-done,.stk-row:hover .stk-bar .sg-dev,.stk-row:hover .stk-bar .sg-plan{filter:brightness(1.08) saturate(1.15);}
@@ -208,8 +225,19 @@
   .stk-bar .sg-done{background:linear-gradient(90deg,#0dbf82,#0aa870);}
   .stk-bar .sg-dev{background:linear-gradient(90deg,#3d74ff,#2b5cff);}
   .stk-bar .sg-plan{background:linear-gradient(90deg,#ffa14d,#f5882b);}
-  .legend{display:flex;gap:14px;margin-top:10px;padding-top:8px;border-top:1px dashed var(--line);font-size:11.5px;color:var(--ink-2);}
+  .legend{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:10px;padding-top:8px;border-top:1px dashed var(--line);font-size:11.5px;color:var(--ink-2);}
+  .legend span{white-space:nowrap;}
   .legend .dot{display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:4px;vertical-align:1px;}
+  /* 负责人占比 SVG 环形图 */
+  .pie-wrap{display:flex;align-items:center;justify-content:center;margin:auto 0;min-height:260px;}
+  .pie-svg{width:100%;max-width:410px;height:auto;filter:drop-shadow(0 6px 14px rgba(23,43,99,.12));}
+  .pie-svg path{transition:opacity .2s ease;}
+  .pie-svg:hover path{opacity:.88;}
+  /* 本周重点主线：两列紧凑排布 */
+  .main-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px 20px;}
+  .main-grid .sub{margin:0;padding:0 0 0 12px;}
+  .main-grid .sub .sd{font-size:12px;line-height:1.55;}
+  @media(max-width:1100px){.main-grid{grid-template-columns:1fr;}}
 </style>
 </head>
 <body>
@@ -244,45 +272,51 @@
   <section id="sec1">
   <h2>一、本周总体概览</h2>
   <div class="kpi">
-    <div class="item tint k1"><div class="num">79</div><div class="lab">本周登记需求项</div></div>
-    <div class="item tint k2"><div class="num">48</div><div class="lab">已完成（60.8%）</div></div>
-    <div class="item tint k3"><div class="num">20</div><div class="lab">推进中（进行中 / 待联调 / 待交付）</div></div>
-    <div class="item tint k4"><div class="num">9</div><div class="lab">未开始（另长期 2 项）</div></div>
+    <div class="item tint k1"><div class="num">105</div><div class="lab">本周登记需求项</div></div>
+    <div class="item tint k2"><div class="num">66</div><div class="lab">已完成（62.9%）</div></div>
+    <div class="item tint k3"><div class="num">21</div><div class="lab">推进中（进行中 / 待联调 / 待交付）</div></div>
+    <div class="item tint k4"><div class="num">14</div><div class="lab">未开始（另长期 2 / 取消 1 / 状态空 1）</div></div>
   </div>
   <div class="ov">
     <div class="col">
       <h3><span class="idx">1</span>需求总盘</h3>
       <div class="chips">
-        <span class="chip chip-g">已完成 48</span>
-        <span class="chip chip-b">推进中 20</span>
-        <span class="chip chip-o">未开始 9</span>
-        <span class="chip chip-r">长期 2</span>
+        <span class="chip chip-g">已完成 <b>66</b></span>
+        <span class="chip chip-b">推进中 <b>21</b></span>
+        <span class="chip chip-o">未开始 <b>14</b></span>
+        <span class="chip chip-r">长期 2 / 取消 1 / 空 1</span>
       </div>
-      <div class="row"><span class="k">覆盖系统/模块</span><span class="v"><b>13 个</b>：直播、销售、直播视频报备审核、auth、获客、运维、合规、群发助手、SCRM、人事、流量结算、直播报备、订单</span></div>
-      <div class="row"><span class="k">整体判断</span><span class="v">直播商品分组、小鹅通带货、转专链、合规退款 V2.0/V2.0.1、群发助手<b>集中交付上线</b>；销售系统迁移与微吼直播间点赞<b>进入联调</b>；直播视频报备审核系统<b>开发推进中</b></span></div>
-      <div class="row"><span class="k">待关注</span><span class="v">销售系统迁移配套接口未闭环、微吼点赞 4 项待联调；人事系统 3 项暂缓未启动</span></div>
+      <div class="row"><span class="k">覆盖系统/模块</span><span class="v"><b>14 个</b>：直播、销售、直播视频报备审核、auth、获客、运维、合规、群发助手、SCRM、人事、流量结算、直播报备、订单、数据</span></div>
+      <div class="row em"><span class="k">整体判断</span><span class="v">直播商品分组、小鹅通带货、转专链、合规退款 V2.0/V2.0.1、群发助手<b>集中交付上线</b>；销售系统迁移与微吼直播间点赞<b>进入联调</b>；直播视频报备审核系统<b>开发推进中</b></span></div>
+      <div class="row warn"><span class="k">待关注</span><span class="v">销售系统迁移配套接口未闭环、微吼点赞 4 项待联调；人事系统 3 项暂缓未启动</span></div>
     </div>
     <div class="col">
       <h3><span class="idx">2</span>本周重点主线</h3>
+      <div class="main-grid">
       <div class="sub">
-        <div class="st">直播系统商品分组与带货链路交付</div>
-        <div class="sd">微吼商品分组 7 项、问卷 2 项周二联调上线；小鹅通直播带货数据分页查询与筛选导出、同步总部商品失败修复、转专链与销售专属链接<b>均已交付</b>。</div>
+        <div class="st"><span class="sn">01</span>直播系统商品分组与带货链路交付</div>
+        <div class="sd">微吼商品分组 7 项、问卷 2 项，小鹅通带货数据、转专链与销售专属链接<b>均已交付</b>。</div>
       </div>
       <div class="sub">
-        <div class="st">合规退款审批 V2.0 / V2.0.1</div>
-        <div class="sd">销售侧客户订单数据接口、合规库表新增扣款/退款/挽留人等字段、全部字段可编辑、作废恢复、手动录入审核、数据来源字段、excel 补齐字段、同账号同月两笔标黄<b>全部上线</b>。</div>
+        <div class="st"><span class="sn">02</span>合规退款审批 V2.0 / V2.0.1</div>
+        <div class="sd">订单数据接口、库表字段、手动录入审核、excel 补齐、同月两笔标黄<b>全部上线</b>。</div>
       </div>
       <div class="sub">
-        <div class="st">群发助手能力完善</div>
-        <div class="sd">群发列表排序优化、动态群发展示发送人、支持无筛选条件群发、充当销售进行群发<b>本周完成</b>；ip 组临时权限已开通。</div>
+        <div class="st"><span class="sn">03</span>群发助手能力完善</div>
+        <div class="sd">列表排序、动态群发展示发送人、无筛选群发、充当销售群发<b>本周完成</b>。</div>
       </div>
       <div class="sub">
-        <div class="st">销售系统迁移联调</div>
-        <div class="sd">鉴权切换综合系统、菜单路由迁移、按钮权限管控、父部门应用子部门、钉钉人员同步、员工信息无鉴权接口<b>处于联调</b>，需锁定上线窗口。</div>
+        <div class="st"><span class="sn">04</span>数据系统报表核对</div>
+        <div class="sd">业绩核对、投产核对、渠道投产比等 8 项<b>已完成</b>；续费标签、绩效核算<b>进行中</b>。</div>
       </div>
       <div class="sub">
-        <div class="st">直播视频报备审核系统与人事系统</div>
-        <div class="sd">报备审核系统前后端环境、账号体系、上传视频接口（断点续传/转码）推进中；人事系统员工档案数据接入与新方案范围<b>暂缓待确认</b>。</div>
+        <div class="st"><span class="sn">05</span>直播视频报备审核系统</div>
+        <div class="sd">前后端环境、账号体系、上传视频接口（断点续传/转码）<b>推进中</b>。</div>
+      </div>
+      <div class="sub">
+        <div class="st"><span class="sn">06</span>人事系统</div>
+        <div class="sd">员工档案数据接入与新方案模块范围<b>暂缓待确认</b>。</div>
+      </div>
       </div>
     </div>
   </div>
@@ -290,37 +324,59 @@
   <div class="charts">
     <div class="card">
       <h3><span class="idx">3</span>各负责人事项占比</h3>
-      <div class="share-row"><span class="nm">谢林容</span><div class="track"><div class="bar" style="width:36.7%"></div></div><span class="val"><b>29 项</b> · 36.7%</span></div>
-      <div class="share-row"><span class="nm">曾珮琤</span><div class="track"><div class="bar" style="width:29.1%"></div></div><span class="val"><b>23 项</b> · 29.1%</span></div>
-      <div class="share-row"><span class="nm">陈凡凡</span><div class="track"><div class="bar" style="width:24.1%"></div></div><span class="val"><b>19 项</b> · 24.1%</span></div>
-      <div class="share-row"><span class="nm">彭嵩</span><div class="track"><div class="bar" style="width:10.1%"></div></div><span class="val"><b>8 项</b> · 10.1%</span></div>
-      <div class="chart-note">口径：按「12.07–12.11周」页签全部登记 79 行统计，每行按技术负责人归属计一次，四人合计 79 项，与登记总数一致。</div>
+      <div class="pie-wrap">
+        <svg class="pie-svg" viewBox="0 0 420 300" role="img" aria-label="各负责人事项占比环形图">
+          <path d="M210.0,30.0 A120,120 0 0 1 329.3,162.5 L275.6,156.9 A66,66 0 0 0 210.0,84.0 Z" fill="#3d74ff" stroke="#fff" stroke-width="2.5"/>
+          <path d="M329.3,162.5 A120,120 0 0 1 199.2,269.5 L204.1,215.7 A66,66 0 0 0 275.6,156.9 Z" fill="#22b8a6" stroke="#fff" stroke-width="2.5"/>
+          <path d="M199.2,269.5 A120,120 0 0 1 91.6,169.7 L144.9,160.8 A66,66 0 0 0 204.1,215.7 Z" fill="#8b6cf0" stroke="#fff" stroke-width="2.5"/>
+          <path d="M91.6,169.7 A120,120 0 0 1 142.4,50.9 L172.8,95.5 A66,66 0 0 0 144.9,160.8 Z" fill="#f5a623" stroke="#fff" stroke-width="2.5"/>
+          <path d="M142.4,50.9 A120,120 0 0 1 210.0,30.0 L210.0,84.0 A66,66 0 0 0 172.8,95.5 Z" fill="#9aa8c7" stroke="#fff" stroke-width="2.5"/>
+          <text x="280.6" y="81.4" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">谢林容</text>
+          <text x="280.6" y="97.4" text-anchor="middle" font-size="11" font-weight="600" fill="#fff">26.7%</text>
+          <text x="270.3" y="218.4" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">彭嵩</text>
+          <text x="270.3" y="234.4" text-anchor="middle" font-size="11" font-weight="600" fill="#fff">24.8%</text>
+          <text x="145.4" y="214.6" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">曾珮琤</text>
+          <text x="145.4" y="230.6" text-anchor="middle" font-size="11" font-weight="600" fill="#fff">21.0%</text>
+          <text x="122.6" y="107.7" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">陈凡凡</text>
+          <text x="122.6" y="123.7" text-anchor="middle" font-size="11" font-weight="600" fill="#fff">18.1%</text>
+          <text x="182.0" y="54.2" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">牟俊红</text>
+          <text x="182.0" y="70.2" text-anchor="middle" font-size="11" font-weight="600" fill="#fff">9.5%</text>
+          <text x="210" y="145" text-anchor="middle" font-size="30" font-weight="800" fill="#1a2b57">105</text>
+          <text x="210" y="167" text-anchor="middle" font-size="11" font-weight="500" fill="#7a87a8">登记需求项</text>
+        </svg>
+      </div>
+      <div class="chart-note">口径：按「12.07–12.11周」页签「技术负责人」列统计全表 105 行，每行计一次，五人合计 105 项（人事系统字段梳理需求归属陈凡凡）。</div>
     </div>
     <div class="card">
       <h3><span class="idx">4</span>各负责人推进情况</h3>
       <div class="stk-row">
-        <div class="top"><span class="nm">谢林容</span><span class="num">已完成 <b>17</b> · 推进中 <b>11</b> · 未开始 <b>1</b></span></div>
-        <div class="stk-bar"><div class="sg-done" style="width:58.6%"></div><div class="sg-dev" style="width:37.9%"></div><div class="sg-plan" style="width:3.4%"></div></div>
+        <div class="top"><span class="nm">谢林容</span><span class="num">已完成 <b>16</b> · 推进中 <b>10</b> · 未开始 <b>1</b> · 状态空 <b>1</b></span></div>
+        <div class="stk-bar"><div class="sg-done" style="width:57.1%"></div><div class="sg-dev" style="width:35.7%"></div><div class="sg-plan" style="width:3.6%"></div><div style="width:3.6%;background:#d1d5db"></div></div>
       </div>
       <div class="stk-row">
-        <div class="top"><span class="nm">曾珮琤</span><span class="num">已完成 <b>17</b> · 推进中 <b>2</b> · 未开始 <b>2</b> · 长期 <b>2</b></span></div>
-        <div class="stk-bar"><div class="sg-done" style="width:73.9%"></div><div class="sg-dev" style="width:8.7%"></div><div class="sg-plan" style="width:8.7%"></div><div style="width:8.7%;background:#94a3b8"></div></div>
+        <div class="top"><span class="nm">彭嵩</span><span class="num">已完成 <b>18</b> · 推进中 <b>2</b> · 未开始 <b>5</b> · 取消 <b>1</b></span></div>
+        <div class="stk-bar"><div class="sg-done" style="width:69.2%"></div><div class="sg-dev" style="width:7.7%"></div><div class="sg-plan" style="width:19.2%"></div><div style="width:3.8%;background:#94a3b8"></div></div>
+      </div>
+      <div class="stk-row">
+        <div class="top"><span class="nm">曾珮琤</span><span class="num">已完成 <b>16</b> · 推进中 <b>2</b> · 未开始 <b>2</b> · 长期 <b>2</b></span></div>
+        <div class="stk-bar"><div class="sg-done" style="width:72.7%"></div><div class="sg-dev" style="width:9.1%"></div><div class="sg-plan" style="width:9.1%"></div><div style="width:9.1%;background:#94a3b8"></div></div>
       </div>
       <div class="stk-row">
         <div class="top"><span class="nm">陈凡凡</span><span class="num">已完成 <b>8</b> · 推进中 <b>5</b> · 未开始 <b>6</b></span></div>
         <div class="stk-bar"><div class="sg-done" style="width:42.1%"></div><div class="sg-dev" style="width:26.3%"></div><div class="sg-plan" style="width:31.6%"></div></div>
       </div>
       <div class="stk-row">
-        <div class="top"><span class="nm">彭嵩</span><span class="num">已完成 <b>6</b> · 推进中 <b>2</b></span></div>
-        <div class="stk-bar"><div class="sg-done" style="width:75%"></div><div class="sg-dev" style="width:25%"></div></div>
+        <div class="top"><span class="nm">牟俊红</span><span class="num">已完成 <b>8</b> · 推进中 <b>2</b>（数据系统）</span></div>
+        <div class="stk-bar"><div class="sg-done" style="width:80%"></div><div class="sg-dev" style="width:20%"></div></div>
       </div>
       <div class="legend">
         <span><span class="dot" style="background:#16a34a"></span>已完成</span>
-        <span><span class="dot" style="background:#2563eb"></span>推进中（含待联调 / 待交付）</span>
+        <span><span class="dot" style="background:#2563eb"></span>推进中</span>
         <span><span class="dot" style="background:#f59e0b"></span>未开始</span>
-        <span><span class="dot" style="background:#94a3b8"></span>长期</span>
+        <span><span class="dot" style="background:#94a3b8"></span>长期 / 取消</span>
+        <span><span class="dot" style="background:#d1d5db"></span>状态空</span>
       </div>
-      <div class="chart-note">口径：与占比图一致，每行按技术负责人归属计一次，四人合计 79 项（已完成 48 / 推进中 20 / 未开始 9 / 长期 2）。</div>
+      <div class="chart-note">口径：与占比图一致，按「技术负责人」列统计五人合计 105 项；推进中含待联调 / 待交付。状态分布为已完成 66 / 推进中 21 / 未开始 14 / 长期 2 / 取消 1 / 状态空 1。</div>
     </div>
   </div>
   </section>
@@ -353,11 +409,6 @@
     <div class="ra">责任方：陈凡凡 / 人事部门 ｜ 下周整理后端开发实施方案，推动人事部门锁定接入开始时间。</div>
   </div>
 
-  <div class="risk m">
-    <div class="rt">5. AI 赋能各业务系统业务计划书</div>
-    <div class="rd">从开发者角度梳理 AI 赋能各业务系统的业务计划书，完成整理汇总并提交报告文档。</div>
-    <div class="ra">责任方：各业务系统开发负责人 ｜ 建议按系统归集 AI 赋能场景与落地路径，形成统一报告文档。</div>
-  </div>
   </section>
 
   <!-- ============ 三、本周进展明细 ============ -->
@@ -455,6 +506,18 @@
     </tr>
 
     <tr>
+      <td class="sys">数据系统</td>
+      <td>
+        <div class="it"><div class="ttl">一段业绩核对（与财务数据一致）、资源报表字段新增及优化 <span class="tag t-done">已完成</span></div></div>
+        <div class="it"><div class="ttl">105 期投产核对（解决历史投放账户多渠道问题）、106 期投流成本核验 <span class="tag t-done">已完成</span></div></div>
+        <div class="it"><div class="ttl">新增每期各渠道投产比、修复回溯自然流费用问题、当前各月续费情况 <span class="tag t-done">已完成</span></div></div>
+        <div class="it"><div class="ttl">历史无理由策略数据比较 <span class="tag t-done">已完成</span></div></div>
+        <div class="it"><div class="ttl">续费标签逻辑确认及验收、一段财务绩效核算（销售系统） <span class="tag t-dev">进行中</span></div></div>
+      </td>
+      <td>牟俊红</td>
+    </tr>
+
+    <tr>
       <td class="sys">SCRM 系统<br>订单系统</td>
       <td>
         <div class="it"><div class="ttl">商品支持转专链、复制为销售专属链接（SCRM 侧） <span class="tag t-done">已交付 · 12.09</span></div></div>
@@ -465,7 +528,7 @@
 
   </table>
   </div>
-  <div class="note">注：明细按「12.07–12.11周」需求表登记行归集，共 79 项；状态与完成日期以需求表为准，口径与概览图表一致。</div>
+  <div class="note">注：明细按「12.07–12.11周」需求表全部登记行归集，共 105 项；状态与完成日期以需求表为准，口径与概览图表一致（含 1 项取消、1 项状态未填）。</div>
   </section>
 
   <!-- ============ 四、下周计划安排 ============ -->
