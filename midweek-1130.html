@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Week1207工作周 钱坤云业务系统及APP周中进展（12.07–12.09）</title>
+<title>Week1207工作周 钱坤云业务系统及APP周总结及下周计划（12.07–12.11）</title>
 <style>
   :root{
     --ink:#111827; --ink-2:#3f4a5c; --ink-3:#8a94a6;
@@ -181,7 +181,7 @@
     td .it .dsc{font-size:11.5px;}
   }
   /* 负责人图表 */
-  .charts{display:grid;grid-template-columns:1fr 1.25fr;gap:14px;margin:16px 0 20px;}
+  .charts{display:grid;grid-template-columns:1fr 1.25fr;gap:14px;margin:16px 0 20px;align-items:start;}
   .charts .card{margin-bottom:0;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;will-change:transform;}
   .charts .card:hover{transform:translateY(-4px) scale(1.02);box-shadow:0 4px 10px rgba(23,43,99,.06),0 18px 40px -14px rgba(23,43,99,.22);border-color:rgba(43,92,255,.35);}
   .charts h3{font-size:14px;font-weight:700;display:flex;align-items:center;gap:8px;padding-bottom:10px;border-bottom:1px solid var(--line);margin-bottom:12px;margin-top:2px;}
@@ -216,11 +216,11 @@
 <div class="page">
 
   <div class="head">
-    <h1>Week1207工作周 钱坤云业务系统及APP周中进展</h1>
+    <h1>Week1207工作周 钱坤云业务系统及APP周总结及下周计划</h1>
     <div class="meta">
-      <span>汇报周期：<b>12.07 – 12.09（周中）</b></span>
-      <span>数据来源：<b>钱坤云业务系统需求管理表 + 各负责人周中进展</b></span>
-      <span>需求进度管理表：<b><a href="https://docs.qq.com/sheet/DSENLdFF6TWJvakhm?tab=wp7ykl" target="_blank">12.07–12.11周在线需求表 ↗</a></b></span>
+      <span>汇报周期：<b>12.07 – 12.11（周总结）</b></span>
+      <span>数据来源：<b>钱坤云业务系统需求管理表 + 各负责人周总结</b></span>
+      <span>在线需求表：<b><a href="https://docs.qq.com/sheet/DSENLdFF6TWJvakhm?tab=wp7ykl" target="_blank">12.07–12.11周 ↗</a></b></span>
     </div>
   </div>
 
@@ -228,12 +228,14 @@
   <nav class="toc">
     <div class="t-title">导 览</div>
     <a href="#sec1">一、本周总体概览</a>
-    <a href="#sec2">二、本周重点关注</a>
-    <a href="#sec3">三、各系统进展明细</a>
-    <div class="t-title" style="margin-top:10px;padding-top:10px;border-top:1px solid var(--line);">其他汇报</div>
+    <a href="#sec2">二、下周重点关注方向</a>
+    <a href="#sec3">三、本周进展明细</a>
+    <a href="#sec4">四、下周计划安排</a>
+    <div class="t-title" style="margin-top:10px;padding-top:10px;border-top:1px solid var(--line);">往期汇报</div>
+    <a href="midweek-1207-mid.html">本周周中进展（12.07–12.09）</a>
+    <a href="midweek-1130-mid.html">周中进展（11.30–12.02）</a>
     <a href="index.html">周总结及下周计划（11.23–11.27）</a>
     <a href="midweek-1123.html">周中进展（11.23–11.25）</a>
-    <a href="midweek-1130-mid.html">周中进展（11.30–12.02）</a>
   </nav>
 
   <main>
@@ -242,44 +244,45 @@
   <section id="sec1">
   <h2>一、本周总体概览</h2>
   <div class="kpi">
-    <div class="item tint k1"><div class="num">79</div><div class="lab">登记需求项</div></div>
-    <div class="item tint k2"><div class="num">47</div><div class="lab">已完成需求项</div></div>
+    <div class="item tint k1"><div class="num">79</div><div class="lab">本周登记需求项</div></div>
+    <div class="item tint k2"><div class="num">48</div><div class="lab">已完成（60.8%）</div></div>
     <div class="item tint k3"><div class="num">20</div><div class="lab">推进中（进行中 / 待联调 / 待交付）</div></div>
-    <div class="item tint k4"><div class="num">9</div><div class="lab">未开始需求项</div></div>
+    <div class="item tint k4"><div class="num">9</div><div class="lab">未开始（另长期 2 项）</div></div>
   </div>
   <div class="ov">
     <div class="col">
       <h3><span class="idx">1</span>需求总盘</h3>
       <div class="chips">
-        <span class="chip chip-g">已完成 47</span>
+        <span class="chip chip-g">已完成 48</span>
         <span class="chip chip-b">推进中 20</span>
         <span class="chip chip-o">未开始 9</span>
-        <span class="chip chip-r">长期 2 / 取消 1</span>
+        <span class="chip chip-r">长期 2</span>
       </div>
-      <div class="row"><span class="k">覆盖系统/模块</span><span class="v"><b>17 个</b>：销售、合规、群发助手、直播、小鹅通/微吼直播小程序、SCRM、企微侧边栏、auth、订单、获客、运维、流量结算、数据、人事、直播报备、直播视频报备审核</span></div>
-      <div class="row"><span class="k">整体判断</span><span class="v">直播商品分组与问卷功能<b>前后端集中上线</b>；数据系统 5 项报表<b>全部完成</b>；销售系统迁移、转专链与直播间点赞<b>进入联调</b></span></div>
+      <div class="row"><span class="k">覆盖系统/模块</span><span class="v"><b>13 个</b>：直播、销售、直播视频报备审核、auth、获客、运维、合规、群发助手、SCRM、人事、流量结算、直播报备、订单</span></div>
+      <div class="row"><span class="k">整体判断</span><span class="v">直播商品分组、小鹅通带货、转专链、合规退款 V2.0/V2.0.1、群发助手<b>集中交付上线</b>；销售系统迁移与微吼直播间点赞<b>进入联调</b>；直播视频报备审核系统<b>开发推进中</b></span></div>
+      <div class="row"><span class="k">待关注</span><span class="v">销售系统迁移配套接口未闭环、微吼点赞 4 项待联调；人事系统 3 项暂缓未启动</span></div>
     </div>
     <div class="col">
       <h3><span class="idx">2</span>本周重点主线</h3>
       <div class="sub">
-        <div class="st">直播商品分组与问卷功能上线</div>
-        <div class="sd">微吼商品分组 7 项、问卷归属人修改 2 项<b>已生产上线</b>（谢林容 / 彭嵩）；小鹅通商品分组与问卷功能本周同步完成。</div>
+        <div class="st">直播系统商品分组与带货链路交付</div>
+        <div class="sd">微吼商品分组 7 项、问卷 2 项周二联调上线；小鹅通直播带货数据分页查询与筛选导出、同步总部商品失败修复、转专链与销售专属链接<b>均已交付</b>。</div>
       </div>
       <div class="sub">
-        <div class="st">小鹅通直播带货数据链路打通</div>
-        <div class="sd">分页实时查询直播带货数据、带货数据筛选导出<b>已完成</b>；同步总部商品失败修复<b>已完成</b>，前后端均已交付。</div>
+        <div class="st">合规退款审批 V2.0 / V2.0.1</div>
+        <div class="sd">销售侧客户订单数据接口、合规库表新增扣款/退款/挽留人等字段、全部字段可编辑、作废恢复、手动录入审核、数据来源字段、excel 补齐字段、同账号同月两笔标黄<b>全部上线</b>。</div>
       </div>
       <div class="sub">
-        <div class="st">销售系统运营查询与权限优化</div>
-        <div class="sd">单人单会话搜索、企微标签管理权限开放、IP 部门渠道去重查询、二段承接可选未销售产品、雷霆部与产品组承接量查询<b>本周完成</b>。</div>
+        <div class="st">群发助手能力完善</div>
+        <div class="sd">群发列表排序优化、动态群发展示发送人、支持无筛选条件群发、充当销售进行群发<b>本周完成</b>；ip 组临时权限已开通。</div>
       </div>
       <div class="sub">
-        <div class="st">数据系统 5 项报表全部完成</div>
-        <div class="sd">一段业绩核对、资源报表字段优化、105 期投产核对、各渠道投产比、回溯自然流费用修复，均由牟俊红<b>本周交付</b>。</div>
+        <div class="st">销售系统迁移联调</div>
+        <div class="sd">鉴权切换综合系统、菜单路由迁移、按钮权限管控、父部门应用子部门、钉钉人员同步、员工信息无鉴权接口<b>处于联调</b>，需锁定上线窗口。</div>
       </div>
       <div class="sub">
-        <div class="st">合规退款审批与群发助手收尾</div>
-        <div class="sd">退款审批 V2.0.1 手动录入与补字段<b>待交付</b>；群发列表排序、动态群发展示发送人、无筛选群发<b>已上线</b>。</div>
+        <div class="st">直播视频报备审核系统与人事系统</div>
+        <div class="sd">报备审核系统前后端环境、账号体系、上传视频接口（断点续传/转码）推进中；人事系统员工档案数据接入与新方案范围<b>暂缓待确认</b>。</div>
       </div>
     </div>
   </div>
@@ -287,103 +290,93 @@
   <div class="charts">
     <div class="card">
       <h3><span class="idx">3</span>各负责人事项占比</h3>
-      <div class="share-row"><span class="nm">谢林容</span><div class="track"><div class="bar" style="width:32.9%"></div></div><span class="val"><b>26 项</b> · 32.9%</span></div>
-      <div class="share-row"><span class="nm">彭嵩</span><div class="track"><div class="bar" style="width:25.3%"></div></div><span class="val"><b>20 项</b> · 25.3%</span></div>
-      <div class="share-row"><span class="nm">曾珮琤</span><div class="track"><div class="bar" style="width:22.8%"></div></div><span class="val"><b>18 项</b> · 22.8%</span></div>
-      <div class="share-row"><span class="nm">陈凡凡</span><div class="track"><div class="bar" style="width:12.7%"></div></div><span class="val"><b>10 项</b> · 12.7%</span></div>
-      <div class="share-row"><span class="nm">牟俊红</span><div class="track"><div class="bar" style="width:6.3%"></div></div><span class="val"><b>5 项</b> · 6.3%</span></div>
-      <div class="chart-note">口径：按「12.07–12.11周」页签全部登记 79 行统计，每行按技术负责人归属计一次，五人合计 79 项，与登记总数一致。</div>
+      <div class="share-row"><span class="nm">谢林容</span><div class="track"><div class="bar" style="width:36.7%"></div></div><span class="val"><b>29 项</b> · 36.7%</span></div>
+      <div class="share-row"><span class="nm">曾珮琤</span><div class="track"><div class="bar" style="width:29.1%"></div></div><span class="val"><b>23 项</b> · 29.1%</span></div>
+      <div class="share-row"><span class="nm">陈凡凡</span><div class="track"><div class="bar" style="width:24.1%"></div></div><span class="val"><b>19 项</b> · 24.1%</span></div>
+      <div class="share-row"><span class="nm">彭嵩</span><div class="track"><div class="bar" style="width:10.1%"></div></div><span class="val"><b>8 项</b> · 10.1%</span></div>
+      <div class="chart-note">口径：按「12.07–12.11周」页签全部登记 79 行统计，每行按技术负责人归属计一次，四人合计 79 项，与登记总数一致。</div>
     </div>
     <div class="card">
       <h3><span class="idx">4</span>各负责人推进情况</h3>
       <div class="stk-row">
-        <div class="top"><span class="nm">谢林容</span><span class="num">已完成 <b>13</b> · 推进中 <b>12</b> · 未开始 <b>1</b></span></div>
-        <div class="stk-bar"><div class="sg-done" style="width:50%"></div><div class="sg-dev" style="width:46.2%"></div><div class="sg-plan" style="width:3.8%"></div></div>
+        <div class="top"><span class="nm">谢林容</span><span class="num">已完成 <b>17</b> · 推进中 <b>11</b> · 未开始 <b>1</b></span></div>
+        <div class="stk-bar"><div class="sg-done" style="width:58.6%"></div><div class="sg-dev" style="width:37.9%"></div><div class="sg-plan" style="width:3.4%"></div></div>
       </div>
       <div class="stk-row">
-        <div class="top"><span class="nm">彭嵩</span><span class="num">已完成 <b>12</b> · 推进中 <b>4</b> · 未开始 <b>3</b> · 取消 <b>1</b></span></div>
-        <div class="stk-bar"><div class="sg-done" style="width:60%"></div><div class="sg-dev" style="width:20%"></div><div class="sg-plan" style="width:15%"></div><div style="width:5%;background:#94a3b8"></div></div>
+        <div class="top"><span class="nm">曾珮琤</span><span class="num">已完成 <b>17</b> · 推进中 <b>2</b> · 未开始 <b>2</b> · 长期 <b>2</b></span></div>
+        <div class="stk-bar"><div class="sg-done" style="width:73.9%"></div><div class="sg-dev" style="width:8.7%"></div><div class="sg-plan" style="width:8.7%"></div><div style="width:8.7%;background:#94a3b8"></div></div>
       </div>
       <div class="stk-row">
-        <div class="top"><span class="nm">曾珮琤</span><span class="num">已完成 <b>12</b> · 推进中 <b>1</b> · 未开始 <b>3</b> · 长期 <b>2</b></span></div>
-        <div class="stk-bar"><div class="sg-done" style="width:66.7%"></div><div class="sg-dev" style="width:5.6%"></div><div class="sg-plan" style="width:16.7%"></div><div style="width:11%;background:#94a3b8"></div></div>
+        <div class="top"><span class="nm">陈凡凡</span><span class="num">已完成 <b>8</b> · 推进中 <b>5</b> · 未开始 <b>6</b></span></div>
+        <div class="stk-bar"><div class="sg-done" style="width:42.1%"></div><div class="sg-dev" style="width:26.3%"></div><div class="sg-plan" style="width:31.6%"></div></div>
       </div>
       <div class="stk-row">
-        <div class="top"><span class="nm">陈凡凡</span><span class="num">已完成 <b>5</b> · 推进中 <b>3</b> · 未开始 <b>2</b></span></div>
-        <div class="stk-bar"><div class="sg-done" style="width:50%"></div><div class="sg-dev" style="width:30%"></div><div class="sg-plan" style="width:20%"></div></div>
-      </div>
-      <div class="stk-row">
-        <div class="top"><span class="nm">牟俊红</span><span class="num">已完成 <b>5</b> · 推进中 <b>0</b> · 未开始 <b>0</b></span></div>
-        <div class="stk-bar"><div class="sg-done" style="width:100%"></div></div>
+        <div class="top"><span class="nm">彭嵩</span><span class="num">已完成 <b>6</b> · 推进中 <b>2</b></span></div>
+        <div class="stk-bar"><div class="sg-done" style="width:75%"></div><div class="sg-dev" style="width:25%"></div></div>
       </div>
       <div class="legend">
         <span><span class="dot" style="background:#16a34a"></span>已完成</span>
         <span><span class="dot" style="background:#2563eb"></span>推进中（含待联调 / 待交付）</span>
         <span><span class="dot" style="background:#f59e0b"></span>未开始</span>
-        <span><span class="dot" style="background:#94a3b8"></span>长期 / 取消</span>
+        <span><span class="dot" style="background:#94a3b8"></span>长期</span>
       </div>
-      <div class="chart-note">口径：与占比图一致，每行按技术负责人归属计一次，五人合计 79 项（已完成 47 / 推进中 20 / 未开始 9 / 长期 2 / 取消 1）。</div>
+      <div class="chart-note">口径：与占比图一致，每行按技术负责人归属计一次，四人合计 79 项（已完成 48 / 推进中 20 / 未开始 9 / 长期 2）。</div>
     </div>
   </div>
   </section>
 
-  <!-- ============ 二、本周重点关注 ============ -->
+  <!-- ============ 二、下周重点关注方向 ============ -->
   <section id="sec2">
-  <h2>二、本周重点关注</h2>
+  <h2>二、下周重点关注方向</h2>
 
   <div class="risk m">
     <div class="rt">1. 销售系统迁移联调上线</div>
-    <div class="rd">鉴权体系切换综合系统、菜单路由迁移、按钮权限管控与数据权限对接处于<b>联调</b>阶段；配套 auth 侧手动新增外部用户、钉钉人员新增/离职同步、员工信息无鉴权接口需同步上线。发现<b>销售系统与钉钉部门、人员不一致</b>，沟通后延期开发。</div>
-    <div class="ra">责任方：谢林容 / 彭嵩 ｜ 建议：以钉钉数据权限为统一标准，锁定迁移上线窗口，配套接口一并验证。</div>
+    <div class="rd">鉴权切换综合系统、菜单路由与按钮权限迁移、父部门应用子部门、钉钉人员新增/离职同步、员工信息无鉴权接口均<b>处于联调</b>，配套接口尚未闭环，迁移上线窗口未锁定。</div>
+    <div class="ra">责任方：谢林容 / 彭嵩 ｜ 下周先完成数据权限确认（梳理钉钉与销售系统部门人员对应方案），再开发联调，配套接口一并验证。</div>
   </div>
 
   <div class="risk m">
-    <div class="rt">2. 转专链与直播间点赞功能收尾</div>
-    <div class="rd">商品支持转专链、列表显示转专链次数、复制销售专属链接处于<b>联调</b>；微吼直播间点赞上报、刷新总数、统计功能进行中，前端支持直播间点赞计划 <b>12.14</b>；关联商品可分享与小程序单独下单页进行中。</div>
-    <div class="ra">责任方：谢林容 / 彭嵩 ｜ 建议：转专链链路与销售专属链接合并验证，点赞功能按 12.14 节点推进。</div>
+    <div class="rt">2. 微吼直播间点赞与转专链收尾</div>
+    <div class="rd">微吼点赞 4 项（心跳点赞数上报、5 秒刷新总数、定期统计、结束统计）<b>待联调</b>；转专链、销售专属链接已交付，关联商品分享与小程序下单页需并线收尾。</div>
+    <div class="ra">责任方：谢林容 / 彭嵩 ｜ 建议点赞链路按节点完成联调，与前端直播间展示一并验证。</div>
   </div>
 
   <div class="risk m">
-    <div class="rt">3. 合规退款审批 V2.0.1</div>
-    <div class="rd">退款审批 V2.0.1 手动录入审核、数据来源字段、excel 补字段<b>待交付</b>；退款订单列表样式与查询条件未开始。</div>
-    <div class="ra">责任方：陈凡凡 / 彭嵩 ｜ 建议：退款审批待交付项本周收尾。</div>
+    <div class="rt">3. 直播视频报备审核系统开发测试上线</div>
+    <div class="rd">前后端环境、账号体系、上传视频接口（断点续传/压缩转码）推进中，视频接口<b>待交付</b>；网络文件系统配置、总体测试、部署上线 3 项<b>未开始</b>，需下周集中冲刺。</div>
+    <div class="ra">责任方：陈凡凡 ｜ 下周完成文件系统与上传功能、总体测试并部署上线（新域名 / nginx / 数据库 / 流水线）。</div>
   </div>
 
   <div class="risk m">
-    <div class="rt">4. 推动人事部门确认员工档案模块数据接入方案</div>
-    <div class="rd">员工档案模块<b>已上线</b>，数据接入方案开始时间待人事部门确认。需推动人事部门明确数据接入的启动时间，确认后进入方案实施。</div>
-    <div class="ra">责任方：陈凡凡 / 人事部门 ｜ 建议：本周对齐接入方式，锁定开始时间后启动方案实施。</div>
+    <div class="rt">4. 人事系统员工档案数据接入</div>
+    <div class="rd">员工档案模块已上线，数据接入方案与开始时间<b>待人事部门确认</b>；新方案模块范围、从钉钉梳理员工档案字段补齐均<b>未启动</b>。</div>
+    <div class="ra">责任方：陈凡凡 / 人事部门 ｜ 下周整理后端开发实施方案，推动人事部门锁定接入开始时间。</div>
   </div>
 
   <div class="risk m">
-    <div class="rt">5. AI 赋能各业务系统业务计划书（开发者角度）</div>
+    <div class="rt">5. AI 赋能各业务系统业务计划书</div>
     <div class="rd">从开发者角度梳理 AI 赋能各业务系统的业务计划书，完成整理汇总并提交报告文档。</div>
-    <div class="ra">责任方：各业务系统开发负责人 ｜ 建议：按系统归集 AI 赋能场景与落地路径，形成统一报告文档本周提交。</div>
+    <div class="ra">责任方：各业务系统开发负责人 ｜ 建议按系统归集 AI 赋能场景与落地路径，形成统一报告文档。</div>
   </div>
-
   </section>
 
-  <!-- ============ 三、各系统进展明细 ============ -->
+  <!-- ============ 三、本周进展明细 ============ -->
   <section id="sec3">
-  <h2>三、各系统进展明细</h2>
+  <h2>三、本周进展明细</h2>
   <div class="tbl-wrap">
   <table>
-    <tr><th style="width:120px;">系统/模块</th><th>事项与进度</th><th style="width:96px;">负责人</th></tr>
+    <tr><th style="width:110px;">系统/模块</th><th>事项与进度</th><th style="width:84px;">负责人</th></tr>
 
     <tr>
-      <td class="sys">直播系统<br>小鹅通/微吼小程序</td>
+      <td class="sys">直播系统</td>
       <td>
-        <div class="it"><div class="ttl">微吼商品分组功能 7 项（新增/修改/删除、分组内添加与移除、分页查询、商品与直播增加分组字段） <span class="tag t-done">已生产上线</span></div></div>
-        <div class="it"><div class="ttl">微吼问卷功能修改 2 项（增加归属老师、列表查询增加问卷名称与归属老师） <span class="tag t-done">已生产上线</span></div></div>
-        <div class="it"><div class="ttl">小鹅通分页实时查询直播带货数据、带货数据筛选导出 <span class="tag t-done">已完成</span></div></div>
-        <div class="it"><div class="ttl">同步总部商品失败修复 <span class="tag t-done">已完成</span></div></div>
-        <div class="it"><div class="ttl">销讲部需求分析与技术文档梳理 <span class="tag t-done">已完成</span></div></div>
-        <div class="it"><div class="ttl">商品支持转专链、列表显示转专链次数、复制为销售专属链接 <span class="tag t-dev">进行中 · 联调</span></div></div>
-        <div class="it"><div class="ttl">微吼直播间点赞：心跳点赞数上报、5 秒刷新总数、定期统计、结束统计 <span class="tag t-dev">进行中</span></div></div>
-        <div class="it"><div class="ttl">商品分组关联商品可分享 + 小程序单独商品下单页 <span class="tag t-dev">进行中</span></div></div>
-        <div class="it"><div class="ttl">微吼支持直播间点赞功能 <span class="tag t-plan">未开始 · 12.14</span></div></div>
+        <div class="it"><div class="ttl">微吼商品分组 7 项（新增/修改/删除分组、分组内添加与移除商品直播、分页查询、商品与直播增加分组字段） <span class="tag t-done">已上线 · 12.07–12.08</span></div></div>
+        <div class="it"><div class="ttl">微吼问卷 2 项（增加归属老师修改、列表查询增加问卷名称与归属老师） <span class="tag t-done">已上线 · 12.08</span></div></div>
+        <div class="it"><div class="ttl">小鹅通分页实时查询直播带货数据、带货数据筛选导出、同步总部商品失败修复 <span class="tag t-done">已交付 · 12.08</span></div></div>
+        <div class="it"><div class="ttl">商品支持转专链、列表显示转专链次数、复制为销售专属链接 <span class="tag t-done">已交付 · 12.09</span></div></div>
+        <div class="it"><div class="ttl">微吼直播间点赞 4 项（心跳点赞数上报、5 秒刷新总数、定期统计、结束统计） <span class="tag t-test">待联调</span></div></div>
+        <div class="it"><div class="ttl">销讲部需求分析与技术文档梳理 <span class="tag t-done">已完成 · 12.01</span></div></div>
         <div class="it"><div class="ttl">梳理销讲部导出表单明细及相关功能开发方案 <span class="tag t-plan">未开始</span></div></div>
-        <div class="it"><div class="ttl">微吼签约跳转至小鹅通签约 <span class="tag t-plan">取消</span></div></div>
       </td>
       <td>谢林容<br>彭嵩</td>
     </tr>
@@ -391,26 +384,25 @@
     <tr>
       <td class="sys">销售系统</td>
       <td>
-        <div class="it"><div class="ttl">单人单会话搜索关键词 <span class="tag t-done">已完成 · 12.07</span></div></div>
-        <div class="it"><div class="ttl">开放企微标签管理权限给总监：仅新增修改、记录操作记录、总监及以上可修改 <span class="tag t-done">已完成 · 12.07</span></div></div>
-        <div class="it"><div class="ttl">IP 部门渠道展示查询（渠道维度单独去重，不按公司计算） <span class="tag t-done">已完成 · 12.08</span></div></div>
-        <div class="it"><div class="ttl">二段设置承接时可选未销售产品 <span class="tag t-done">已完成 · 12.07</span></div></div>
-        <div class="it"><div class="ttl">雷霆部数据查看（多企微分开显示）、产品组某时间段承接量查询 <span class="tag t-done">已完成</span></div></div>
-        <div class="it"><div class="ttl">企微客户退款审批 V2.0 优化（销售侧订单查询接口等） <span class="tag t-done">已完成 · 12.04</span></div></div>
-        <div class="it"><div class="ttl">系统迁移：鉴权切换综合系统、菜单路由迁移、按钮权限管控、数据权限对接 <span class="tag t-dev">进行中 · 联调</span></div><div class="dsc">销售系统与钉钉部门/人员不一致，沟通后延期开发；需与权限迁移一并上线</div></div>
-        <div class="it"><div class="ttl">设置了父部门需同时应用到子部门 <span class="tag t-dev">进行中 · 待联调</span></div></div>
-        <div class="it"><div class="ttl">绩效结算/业绩提成计算、客户维度升级续费查看 <span class="tag t-plan">未开始</span></div></div>
+        <div class="it"><div class="ttl">单人单会话搜索、二段承接可选未销售产品、开放企微标签管理权限给总监、IP 部门渠道去重查询 <span class="tag t-done">已完成 · 12.07–12.08</span></div></div>
+        <div class="it"><div class="ttl">雷霆部数据分开展示、产品组某时段承接量查询、直播报备信息同步云文档、增加绩效结算周期管理 <span class="tag t-done">已完成 · 12.09–12.11</span></div></div>
+        <div class="it"><div class="ttl">增加客户和所有接触过销售的成交会话 <span class="tag t-done">已交付 · 12.11</span></div></div>
+        <div class="it"><div class="ttl">企微客户退款 V2.0（销售侧新增客户订单数据接口） <span class="tag t-done">已上线 · 12.04</span></div></div>
+        <div class="it"><div class="ttl">按钮、列表权限在综合系统手动配置 <span class="tag t-done">已完成</span></div></div>
+        <div class="it"><div class="ttl">系统迁移：鉴权切换综合系统、菜单路由迁移、按钮权限管控、数据权限对接 <span class="tag t-dev">进行中 · 联调</span></div><div class="dsc">含父部门应用子部门、钉钉人员新增/离职同步、员工信息无鉴权接口，配套接口需一并上线</div></div>
+        <div class="it"><div class="ttl">销售系统迁移前置：数据权限确认（梳理钉钉与销售系统部门人员对应方案） <span class="tag t-dev">进行中</span></div></div>
+        <div class="it"><div class="ttl">客户维度查看升级/续费情况、绩效结算与业绩提成计算 <span class="tag t-dev">进行中 · 需求排期</span></div></div>
         <div class="it"><div class="ttl">各段客户续费/升级数据统计及可视化（打标签、侧边栏、系统页面） <span class="tag t-plan">未开始</span></div></div>
       </td>
-      <td>曾珮琤<br>谢林容<br>彭嵩<br>陈凡凡</td>
+      <td>曾珮琤<br>谢林容<br>陈凡凡<br>彭嵩</td>
     </tr>
 
     <tr>
       <td class="sys">合规系统</td>
       <td>
-        <div class="it"><div class="ttl">退款审批 V2.0.1：新增手动录入退款审核、数据来源字段、excel 补齐字段、同账号同月两笔标黄 <span class="tag t-test">待交付 · 12.08</span></div></div>
-        <div class="it"><div class="ttl">新增手动退款审批单功能 <span class="tag t-done">已完成</span></div></div>
-        <div class="it"><div class="ttl">退款订单列表样式修改、增加查询条件、金额列可计算 <span class="tag t-plan">未开始</span></div></div>
+        <div class="it"><div class="ttl">退款审批 V2.0.1：新增手动退款审批单、列表样式修改、查询条件、金额自动计算 <span class="tag t-done">已交付 · 12.08–12.10</span></div></div>
+        <div class="it"><div class="ttl">退款审批 V2.0.1：手动录入退款审核接口、数据来源字段、excel 补齐字段、同账号同月两笔标黄 <span class="tag t-done">已上线 · 12.08</span></div></div>
+        <div class="it"><div class="ttl">订单退款审核导出 excel 删除"是否加急"字段、同月退款笔数字段顺序调整 <span class="tag t-done">已完成 · 12.11</span></div></div>
       </td>
       <td>陈凡凡<br>彭嵩</td>
     </tr>
@@ -419,56 +411,115 @@
       <td class="sys">群发助手<br>auth 系统</td>
       <td>
         <div class="it"><div class="ttl">群发列表排序优化、动态群发展示发送人、支持无筛选条件群发 <span class="tag t-done">已上线 · 12.09</span></div></div>
+        <div class="it"><div class="ttl">充当销售进行群发 <span class="tag t-done">已完成 · 12.11</span></div></div>
         <div class="it"><div class="ttl">给 ip 组所有成员开通群发助手临时权限 <span class="tag t-done">已完成 · 12.08</span></div></div>
-        <div class="it"><div class="ttl">充当销售进行群发 <span class="tag t-dev">进行中 · 12.11</span></div></div>
+        <div class="it"><div class="ttl">综合系统角色权限页新增员工手动添加（等权限迁移后上线） <span class="tag t-test">待联调</span></div></div>
         <div class="it"><div class="ttl">手动新增外部非钉钉用户同步、钉钉人员新增/离职同步 <span class="tag t-dev">进行中 · 联调</span></div></div>
-        <div class="it"><div class="ttl">综合系统角色权限页新增员工手动添加功能 <span class="tag t-test">待联调</span></div></div>
-        <div class="it"><div class="ttl">订单系统：迁移改造员工信息查询新增无需鉴权接口 <span class="tag t-dev">进行中 · 联调</span></div></div>
       </td>
       <td>陈凡凡<br>谢林容<br>彭嵩</td>
     </tr>
 
     <tr>
-      <td class="sys">获客系统<br>流量结算<br>运维系统</td>
+      <td class="sys">直播视频<br>报备审核系统</td>
       <td>
-        <div class="it"><div class="ttl">排查暂无法添加、授权小红书问题（小红夹不可与第三方转码同用）、频繁提醒新增覃天 <span class="tag t-done">已完成 · 12.08</span></div></div>
-        <div class="it"><div class="ttl">流量结算：新增测试页面、订单数优化为明细成交与退款分开、11 月前无渠道不查看 <span class="tag t-done">已完成 · 12.08</span></div></div>
-        <div class="it"><div class="ttl">搭建证书/域名监测系统、部署服务部工作系统 <span class="tag t-done">已完成 · 12.08/12.09</span></div></div>
-        <div class="it"><div class="ttl">直播报备管理系统：需求敲定，根据 ES 消息锚定实现报备信息绑定直播录屏 <span class="tag t-done">已完成</span></div></div>
-        <div class="it"><div class="ttl">全部链接由悟空数据库切换至钱坤数据库 <span class="tag t-dev">进行中</span></div></div>
-        <div class="it"><div class="ttl">高频查询走 redis <span class="tag t-plan">未开始 · 12.11</span></div></div>
-        <div class="it"><div class="ttl">小鹅通切换千壑域名、协助服务部发版（案例跟踪工具） <span class="tag t-plan">长期跟进</span></div></div>
-      </td>
-      <td>曾珮琤</td>
-    </tr>
-
-    <tr>
-      <td class="sys">人事管理系统<br>直播视频报备审核</td>
-      <td>
-        <div class="it"><div class="ttl">员工档案模块数据接入方案确认及实施 <span class="tag t-plan">暂缓 · 导入方式待定</span></div></div>
-        <div class="it"><div class="ttl">业务提报新方案的功能模块范围调整确认 <span class="tag t-plan">未开始</span></div></div>
-        <div class="it"><div class="ttl">直播视频报备审核系统：账号体系、群会话解析、断点续传上传、视频转码、自动更新文档、部署上线 <span class="tag t-dev">进行中</span></div></div>
+        <div class="it"><div class="ttl">构建前后端环境（Vue3 + Vite + Element Plus / Python 3.11 + FastAPI + MySQL） <span class="tag t-dev">进行中</span></div></div>
+        <div class="it"><div class="ttl">新增账号体系 - 登录校验（创建账号、修改密码、数据库表接口） <span class="tag t-dev">进行中</span></div></div>
+        <div class="it"><div class="ttl">拉取直播审核报备群会话内容、解析直播群聊；修正误将订单退款审核群聊一并拉入 <span class="tag t-dev">进行中</span></div></div>
+        <div class="it"><div class="ttl">新增上传视频接口，支持断点续传、切片合并、压缩转码 <span class="tag t-test">待交付</span></div></div>
+        <div class="it"><div class="ttl">网络文件系统配置、前后端总体测试、部署上线（域名 / nginx / 数据库 / 流水线） <span class="tag t-plan">未开始</span></div></div>
       </td>
       <td>陈凡凡</td>
     </tr>
 
     <tr>
-      <td class="sys">数据系统</td>
+      <td class="sys">获客系统<br>运维系统<br>流量结算<br>直播报备</td>
       <td>
-        <div class="it"><div class="ttl">一段业绩核对（与财务数据一致性） <span class="tag t-done">已完成</span></div></div>
-        <div class="it"><div class="ttl">资源报表系统字段新增及优化、105 期投产核对（解决历史投放账户多渠道问题） <span class="tag t-done">已完成</span></div></div>
-        <div class="it"><div class="ttl">新增每期各渠道投产比、修复回溯自然流费用问题 <span class="tag t-done">已完成</span></div></div>
+        <div class="it"><div class="ttl">排查暂无法添加授权小红书、频繁提醒新增覃天、阈值管理增加部门搜索、进线频繁优化沟通 <span class="tag t-done">已完成 · 12.08–12.11</span></div></div>
+        <div class="it"><div class="ttl">全部链接悟空数据库切换至钱坤数据库、搭建证书/域名监测系统、部署服务部工作系统 <span class="tag t-done">已完成 · 12.08–12.09</span></div></div>
+        <div class="it"><div class="ttl">流量结算：新增测试页面、订单数优化为明细成交与退款分开、11 月前无渠道不查看 <span class="tag t-done">已完成 · 12.08</span></div></div>
+        <div class="it"><div class="ttl">直播报备管理系统：需求敲定，按 ES 消息锚定实现报备信息绑定直播录屏 <span class="tag t-done">已完成 · 12.08</span></div></div>
+        <div class="it"><div class="ttl">高频查询走 redis <span class="tag t-plan">未开始</span></div></div>
+        <div class="it"><div class="ttl">小鹅通切换千壑域名、协助服务部发版 <span class="tag t-plan">长期跟进</span></div></div>
       </td>
-      <td>牟俊红</td>
+      <td>曾珮琤</td>
+    </tr>
+
+    <tr>
+      <td class="sys">人事管理系统</td>
+      <td>
+        <div class="it"><div class="ttl">员工档案模块（已上线）数据接入方案确认及实施 <span class="tag t-plan">暂缓 · 待确认</span></div></div>
+        <div class="it"><div class="ttl">就业务提报的新方案进行功能模块范围调整确认 <span class="tag t-plan">未开始</span></div></div>
+        <div class="it"><div class="ttl">从钉钉梳理员工档案字段，补齐到人事系统 <span class="tag t-plan">未开始</span></div></div>
+      </td>
+      <td>陈凡凡</td>
+    </tr>
+
+    <tr>
+      <td class="sys">SCRM 系统<br>订单系统</td>
+      <td>
+        <div class="it"><div class="ttl">商品支持转专链、复制为销售专属链接（SCRM 侧） <span class="tag t-done">已交付 · 12.09</span></div></div>
+        <div class="it"><div class="ttl">销售系统迁移需改造：查询员工信息新增无需鉴权接口（订单系统） <span class="tag t-dev">进行中 · 联调</span></div></div>
+      </td>
+      <td>谢林容<br>彭嵩</td>
     </tr>
 
   </table>
   </div>
-  <div class="note">注：明细按「12.07–12.11周」需求表登记行归集；已完成项标注的实际完成日期以需求表为准；状态口径与概览图表一致。</div>
+  <div class="note">注：明细按「12.07–12.11周」需求表登记行归集，共 79 项；状态与完成日期以需求表为准，口径与概览图表一致。</div>
+  </section>
+
+  <!-- ============ 四、下周计划安排 ============ -->
+  <section id="sec4">
+  <h2>四、下周计划安排（12.14–12.18）</h2>
+  <div class="tbl-wrap">
+  <table>
+    <tr><th style="width:104px;">系统/模块</th><th>事项</th><th style="width:136px;">计划</th><th style="width:72px;">优先级</th><th style="width:66px;">负责人</th></tr>
+
+    <tr>
+      <td class="sys">销售系统</td>
+      <td>客户维度查看各段产品升级/续费情况（打标签、侧边栏、系统页面）；绩效结算数据计算、业绩提成数据计算</td>
+      <td>需求开发</td><td>P1 / P2</td><td>曾珮琤</td>
+    </tr>
+    <tr>
+      <td class="sys">直播系统<br>（迁移前置）</td>
+      <td>销售系统迁移前置数据权限确认：梳理钉钉与销售系统部门人员对应方案与技术文档，据文档开发与联调</td>
+      <td>技术文档 / 联调</td><td>P0</td><td>谢林容</td>
+    </tr>
+    <tr>
+      <td class="sys">直播报备<br>管理系统</td>
+      <td>前端项目搭建、新增/修改账号、视频上传功能</td>
+      <td>功能开发</td><td>P0</td><td>彭嵩</td>
+    </tr>
+    <tr>
+      <td class="sys">微吼直播</td>
+      <td>支持直播间点赞功能</td>
+      <td>功能开发</td><td>P0</td><td>彭嵩</td>
+    </tr>
+    <tr>
+      <td class="sys">销售系统</td>
+      <td>各段客户续费/升级数据统计及可视化（打标签、侧边栏、系统页面）</td>
+      <td>功能开发</td><td>P0</td><td>彭嵩</td>
+    </tr>
+    <tr>
+      <td class="sys">直播视频<br>报备审核</td>
+      <td>文件系统配置与上传功能、前后端总体测试、部署上线（域名 / nginx / 数据库 / 运行环境 / 流水线）</td>
+      <td>开发测试 / 上线</td><td>P1</td><td>陈凡凡</td>
+    </tr>
+    <tr>
+      <td class="sys">人事系统</td>
+      <td>整理后端开发实施方案；从钉钉梳理员工档案字段补齐到人事系统</td>
+      <td>梳理 / 开发</td><td>P1</td><td>陈凡凡</td>
+    </tr>
+
+  </table>
+  </div>
+  <div class="note">注：下周计划按各负责人周总结「下周项目推进计划」归集；优先级以负责人填报为准。</div>
   </section>
 
   </main>
   </div>
+
+  <div class="foot">钱坤云业务系统 · Week1207 工作周（12.07–12.11）周总结及下周计划 ｜ 数据截至 2026-12-11</div>
 </div>
 </body>
 </html>
